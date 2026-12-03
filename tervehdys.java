@@ -7,7 +7,10 @@ public class tervehdys {
         System.out.print("Mikä sinun nimesi on? ");
         String nimi = lukija.nextLine();
 
-        System.out.println("Hei " + nimi + "!");
+        System.out.print("Syota Ikäsi: ");
+        int ika = Integer.parseInt(lukija.nextLine());
+
+        System.out.println("Hei " + nimi + ", ikäsi on " + ika + "!");
     
 
         lukija.close();
